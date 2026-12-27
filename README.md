@@ -17,7 +17,7 @@ email      devrobertcodes@gmail.com
 twitter    @_devrobert
 ```
 
-[Portfolio](https://robertbuilds.website) | [Email](mailto:devrobertcodes@gmail.com) | [Twitter @_devrobert](https://twitter.com/_devrobert)
+[portfolio](https://robertbuilds.website) &nbsp;&nbsp; [email](mailto:devrobertcodes@gmail.com) &nbsp;&nbsp; [social](https://twitter.com/_devrobert)
 
 ## Featured Projects
 
