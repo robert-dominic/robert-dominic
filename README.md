@@ -1,31 +1,60 @@
-```console
-robert@dev:~$ whoami
-Robert Dominic. Creative front-end developer.
+```bash
+$ whoami
+Robert Dominic, frontend engineer
 
-robert@dev:~$ cat about.txt
-I design and build websites, web apps and browser tools.
-I can't stand an ugly or slow one.
+$ cat about.txt
+I build typed React interfaces, PWAs, Chrome extensions and
+Atlassian Forge apps. I care about bundle size, accessibility,
+offline behaviour and motion that does not jank on low-end phones.
 
-robert@dev:~$ ls services/
-websites/        designed around what you do and who you do it for
-web-apps/        tools that turn hand-done tasks into a few clicks
-extensions/      Chrome extensions that work inside your browser
-integrations/    tools inside the apps your team already uses, like Jira
-motion/          scroll effects and interactions that feel alive
+$ ls stack/
+typescript  react  next.js  tailwind  gsap  framer-motion
+vite  pwa  node  postgresql  supabase  forge  chrome-extensions
 
-robert@dev:~$ cat now.txt
-Open to new projects. Pushing into 3D and high-end motion sites,
-and going deeper into integrations.
-
-robert@dev:~$ cat stack.txt
-TypeScript · React · Next.js · Tailwind CSS · Vite · Figma
+$ cat contact.txt
+portfolio  robertbuilds.website
+email      devrobertcodes@gmail.com
+twitter    @_devrobert
 ```
 
-**Featured**
+[Portfolio](https://robertbuilds.website) | [Email](mailto:devrobertcodes@gmail.com) | [Twitter @_devrobert](https://twitter.com/_devrobert)
 
-- [histor](https://github.com/robert-dominic/histor) - investigate history's unsolved mysteries. Read the story, weigh what people say, tell record from legend, and decide for yourself.
-- [scenehunt](https://github.com/robert-dominic/scenehunt) - installable movie and TV discovery app with where-to-watch info, a library that works offline, on-device recommendations and new release alerts.
+## Featured Projects
 
-Outside code, I touch grass, play chess, and enjoy anime and football.
+### Histor
 
-[Portfolio](https://robertbuilds.website) · [Email](mailto:devrobert.codes@gmail.com)
+Content-driven investigation site. Each case is a folder of sourced documents, record, disputed and legend kept separate, with integrity tests asserting rendered text matches sources. React, TypeScript, GSAP.
+
+[Live](https://histor.space) | [Devpost](https://devpost.com/software/histor)
+
+---
+
+### Sprint Wrapped
+
+Atlassian Forge app for Jira. Reconstructs sprint history from changelog data into a slide replay, detects stuck items against baselines, Rovo agent answers from the same dataset and can create action items. React, JavaScript, Forge, Rovo.
+
+[Devpost](https://devpost.com/software/sprint-wrapped)
+
+---
+
+### Playbox
+
+26 games, one codebase. Shared profile, daily challenge seeding, achievements, leaderboards, service worker offline cache, full chess move validation. React, TypeScript, Vite, PWA.
+
+[Live](https://theplaybox.vercel.app)
+
+---
+
+### SceneHunt
+
+TMDB-powered discovery PWA. Debounced search, where-to-watch providers, IndexedDB library, on-device recommendation scoring from user ratings, JSON import and export. React, TypeScript, Tailwind.
+
+[Live](https://scene-hunt-movies.vercel.app)
+
+---
+
+### Records Sync
+
+Chrome extension for a dashboard with no export. DOM extraction, duplicate detection against Google Sheets, hidden tabs for missing fields, Apps Script webhook sync with progress overlay. React, Apps Script.
+
+[Repo](https://github.com/robert-dominic/records_sync)
