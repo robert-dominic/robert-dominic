@@ -19,13 +19,16 @@ twitter    @_devrobert
 
 [portfolio](https://robertbuilds.website) &nbsp;&nbsp; [email](mailto:devrobertcodes@gmail.com) &nbsp;&nbsp; [social](https://twitter.com/_devrobert)
 
+![portfolio](https://img.shields.io/badge/portfolio-000?style=flat-square) ![email](https://img.shields.io/badge/email-000?style=flat-square) ![social](https://img.shields.io/badge/social-000?style=flat-square)
+
+
 ## Featured Projects
 
 ### Histor
 
 Content-driven investigation site. Each case is a folder of sourced documents, record, disputed and legend kept separate, with integrity tests asserting rendered text matches sources. React, TypeScript, GSAP.
 
-[Live](https://histor.space) | [Devpost](https://devpost.com/software/histor)
+[live](https://histor.space) | [devpost](https://devpost.com/software/histor)
 
 ---
 
@@ -33,7 +36,7 @@ Content-driven investigation site. Each case is a folder of sourced documents, r
 
 Atlassian Forge app for Jira. Reconstructs sprint history from changelog data into a slide replay, detects stuck items against baselines, Rovo agent answers from the same dataset and can create action items. React, JavaScript, Forge, Rovo.
 
-[Devpost](https://devpost.com/software/sprint-wrapped)
+[devpost](https://devpost.com/software/sprint-wrapped)
 
 ---
 
@@ -41,7 +44,7 @@ Atlassian Forge app for Jira. Reconstructs sprint history from changelog data in
 
 26 games, one codebase. Shared profile, daily challenge seeding, achievements, leaderboards, service worker offline cache, full chess move validation. React, TypeScript, Vite, PWA.
 
-[Live](https://theplaybox.vercel.app)
+[live](https://theplaybox.vercel.app)
 
 ---
 
@@ -49,7 +52,7 @@ Atlassian Forge app for Jira. Reconstructs sprint history from changelog data in
 
 TMDB-powered discovery PWA. Debounced search, where-to-watch providers, IndexedDB library, on-device recommendation scoring from user ratings, JSON import and export. React, TypeScript, Tailwind.
 
-[Live](https://scene-hunt-movies.vercel.app)
+[live](https://scene-hunt-movies.vercel.app)
 
 ---
 
@@ -57,4 +60,4 @@ TMDB-powered discovery PWA. Debounced search, where-to-watch providers, IndexedD
 
 Chrome extension for a dashboard with no export. DOM extraction, duplicate detection against Google Sheets, hidden tabs for missing fields, Apps Script webhook sync with progress overlay. React, Apps Script.
 
-[Repo](https://github.com/robert-dominic/records_sync)
+[repo](https://github.com/robert-dominic/records_sync)
