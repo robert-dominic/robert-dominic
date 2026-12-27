@@ -19,8 +19,6 @@ twitter    @_devrobert
 
 [portfolio](https://robertbuilds.website) &nbsp;&nbsp; [email](mailto:devrobertcodes@gmail.com) &nbsp;&nbsp; [social](https://twitter.com/_devrobert)
 
-<a href="https://robertbuilds.website"><img src="https://img.shields.io/badge/portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="portfolio"></a> <a href="mailto:devrobertcodes@gmail.com"><img src="https://img.shields.io/badge/email-000000?style=flat-square&logo=gmail&logoColor=white" alt="email"></a> <a href="https://twitter.com/_devrobert"><img src="https://img.shields.io/badge/social-000000?style=flat-square&logo=x&logoColor=white" alt="social"></a>
-
 
 
 ## Featured Projects
