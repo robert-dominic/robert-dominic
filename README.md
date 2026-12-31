@@ -43,7 +43,7 @@ Atlassian Forge app for Jira. Reconstructs sprint history from changelog data in
 
 26 games, one codebase. Shared profile, daily challenge seeding, achievements, leaderboards, service worker offline cache, full chess move validation. React, TypeScript, Vite, PWA.
 
-[live](https://theplaybox.vercel.app)
+[live](https://playbox.robertbuilds.website)
 
 ---
 
@@ -51,7 +51,7 @@ Atlassian Forge app for Jira. Reconstructs sprint history from changelog data in
 
 TMDB-powered discovery PWA. Debounced search, where-to-watch providers, IndexedDB library, on-device recommendation scoring from user ratings, JSON import and export. React, TypeScript, Tailwind.
 
-[live](https://scene-hunt-movies.vercel.app)
+[live](https://scenehunt.robertbuilds.website)
 
 ---
 
